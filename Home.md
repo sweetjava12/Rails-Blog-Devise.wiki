@@ -1,4 +1,4 @@
-Welcome to the Rails-Blog-Devise wiki!
+##Welcome to the Rails-Blog-Devise wiki!##
 
 This is simple blogging app and is a work in progress. The initial version, v1.0, is stable and can be seen [here](http://blogdesing.herokuapp.com)
 
